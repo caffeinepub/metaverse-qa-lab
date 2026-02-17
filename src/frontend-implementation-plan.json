@@ -1,0 +1,60 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Metaverse QA Lab — Go Live (Deployment) documentation section + navigation",
+  "requirements": [
+    {
+      "id": "REQ-10",
+      "summary": "Create a new \"Go Live\" documentation section that explains deploying to the Internet Computer using dfx, including prerequisites, local/mainnet steps, verification checklist, and copyable command blocks.",
+      "acceptanceCriteria": [
+        "A new page section exists with a stable DOM id (e.g., \"go-live\") that can be linked to via in-page navigation.",
+        "All user-facing text in the new section is in English.",
+        "The section includes: prerequisites (dfx install, ICP identity/wallet notes at a high level), local deploy steps, mainnet deploy steps, and a verification checklist (open canister URL, smoke-check key sections load).",
+        "The section includes at least two copy-to-clipboard code blocks for the most important command sequences (e.g., local deploy and ic deploy)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/content/goLive.ts",
+          "operation": "create",
+          "description": "Add English-only content for the Go Live section: prerequisites, local deploy commands, mainnet deploy commands, and a post-deploy verification checklist."
+        },
+        {
+          "path": "frontend/src/components/GoLiveSection.tsx",
+          "operation": "create",
+          "description": "Implement the new Go Live UI section with a stable section id=\"go-live\". Use existing shadcn/ui building blocks (e.g., Card, Button, Badge, Accordion) and the app’s established dark futuristic styling. Include at least two copy-to-clipboard code blocks for command sequences (e.g., local deploy and mainnet deploy). Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Add a \"Go Live\" item to top navigation (desktop + mobile) that smooth-scrolls to the deployment section and closes the mobile menu.",
+      "acceptanceCriteria": [
+        "Top navigation displays a new \"Go Live\" item alongside the existing items.",
+        "Clicking/tapping \"Go Live\" scrolls smoothly to the deployment section and closes the mobile sheet menu if open.",
+        "The navigation update works on both desktop and mobile layouts."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/TopNav.tsx",
+          "operation": "modify",
+          "description": "Add a new nav item pointing to id \"go-live\" with label \"Go Live\" in both desktop and mobile navigation lists, reusing the existing smooth-scroll behavior and ensuring the mobile Sheet closes after selection."
+        }
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "summary": "Render the new Go Live section inside the existing single-page layout in the same scroll flow and consistent theme.",
+      "acceptanceCriteria": [
+        "The \"Go Live\" section is included in the main page render order and is reachable by scrolling.",
+        "The section styling is consistent with the existing futuristic dark theme (cards, headings, spacing)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/PlannerPage.tsx",
+          "operation": "modify",
+          "description": "Import and render GoLiveSection within the main single-page layout so it appears in the same scroll flow as the existing sections (place near CI/CD to match documentation flow), ensuring it is reachable by scroll and by the new top-nav link."
+        }
+      ]
+    }
+  ]
+}

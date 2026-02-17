@@ -1,0 +1,63 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-add-a-new-go-live-section-to-the-qa-documentation-ui-that-explains-how-to-deploy-the-app-to-the-internet-computer-mainnet-using-dfx-including-prerequisites-build-deploy-commands-and-post-deploy-verification-steps",
+      "featureTitle": "Add a new \"Go Live\" section to the QA documentation UI that explains how to deploy the app to the Internet Computer (mainnet) using dfx, including prerequisites, build/deploy commands, and post-deploy verification steps.",
+      "files": [
+        "frontend/src/components/GoLiveSection.tsx",
+        "frontend/src/content/goLive.ts"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-the-top-navigation-desktop-and-mobile-to-include-a-go-live-link-that-smooth-scrolls-to-the-new-deployment-section",
+      "featureTitle": "Update the top navigation (desktop and mobile) to include a \"Go Live\" link that smooth-scrolls to the new deployment section.",
+      "files": [
+        "frontend/src/components/TopNav.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-render-the-new-go-live-section-within-the-main-single-page-layout-so-it-appears-in-the-same-scroll-flow-as-the-existing-sections-functional-non-functional-test-cases-automation-ci-cd-risks-structure",
+      "featureTitle": "Render the new \"Go Live\" section within the main single-page layout so it appears in the same scroll flow as the existing sections (Functional, Non-Functional, Test Cases, Automation, CI/CD, Risks, Structure).",
+      "files": [
+        "frontend/src/pages/PlannerPage.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

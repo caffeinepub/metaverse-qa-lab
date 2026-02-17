@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "QA automation framework for a Metaverse Collaboration Platform using a black-box testing approach across web, mobile, VR/AR, and backend APIs, including test design, automation, CI/CD integration, reporting, risk analysis, and a structured project folder layout.",
+  "architectural_notes": [
+    "Black-box QA approach (no internal code visibility); validate via UI and public APIs only.",
+    "Automation toolchain: Selenium/Playwright for web UI, Appium for mobile, API validation for backend services.",
+    "CI/CD plan targets Jenkins with test reporting via Allure and/or Extent."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-web-ui-that-documents-functional-test-scenarios-for-a-metaverse-collaboration-platform-explicitly-covering-vr-ar-login-and-authentication-avatar-creation-customization-real-time-chat-file-sharing-meeting-integrations-and-cross-device-compatibility-vr-headset-mobile-web",
+      "title": "Create a web UI that documents functional test scenarios for a Metaverse Collaboration Platform, explicitly covering: VR/AR login and authentication, avatar creation/customization, real-time chat, file sharing, meeting integrations, and cross-device compatibility (VR headset, mobile, web).",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-web-ui-that-documents-non-functional-test-scenarios-for-the-same-metaverse-collaboration-platform-including-performance-scalability-security-and-accessibility-considerations-aligned-to-black-box-testing",
+      "title": "Create a web UI that documents non-functional test scenarios for the same Metaverse Collaboration Platform, including performance, scalability, security, and accessibility considerations aligned to black-box testing.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-and-display-black-box-test-cases-using-equivalence-partitioning-boundary-value-analysis-and-user-workflow-validation-mapped-to-the-platform-features-vr-ar-auth-avatar-chat-files-meetings-cross-device",
+      "title": "Design and display black-box test cases using equivalence partitioning, boundary value analysis, and user workflow validation, mapped to the platform features (VR/AR auth, avatar, chat/files/meetings, cross-device).",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-provide-an-automation-execution-plan-section-that-outlines-how-to-automate-tests-for-web-selenium-playwright-mobile-appium-and-backend-service-validation-api-tests-including-what-layers-are-covered-and-example-test-suite-groupings-without-requiring-access-to-internal-code",
+      "title": "Provide an automation execution plan section that outlines how to automate tests for web (Selenium/Playwright), mobile (Appium), and backend service validation (API tests), including what layers are covered and example test suite groupings—without requiring access to internal code.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-provide-a-ci-cd-integration-plan-section-describing-jenkins-pipeline-stages-for-executing-the-automated-suites-and-generating-reports-via-allure-and-or-extent-including-where-artifacts-are-produced-and-retained",
+      "title": "Provide a CI/CD integration plan section describing Jenkins pipeline stages for executing the automated suites and generating reports via Allure and/or Extent, including where artifacts are produced and retained.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-provide-a-risk-analysis-section-that-summarizes-key-qa-risks-and-mitigations-for-performance-scalability-security-and-accessibility-for-the-metaverse-collaboration-platform-features-auth-avatar-chat-files-meetings-cross-device",
+      "title": "Provide a risk analysis section that summarizes key QA risks and mitigations for performance, scalability, security, and accessibility for the Metaverse Collaboration Platform features (auth, avatar, chat/files/meetings, cross-device).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-deliver-and-display-a-structured-qa-automation-framework-folder-layout-tests-data-reports-configs-tailored-to-the-described-toolchain-selenium-playwright-appium-api-tests-allure-extent-jenkins-as-a-browsable-tree-and-as-a-copyable-snippet",
+      "title": "Deliver and display a structured QA automation framework folder layout (tests, data, reports, configs) tailored to the described toolchain (Selenium/Playwright, Appium, API tests, Allure/Extent, Jenkins), as a browsable tree and as a copyable snippet.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-coherent-futuristic-visual-theme-dark-high-contrast-neon-accented-across-the-entire-ui-with-consistent-typography-spacing-and-component-styling",
+      "title": "Apply a coherent futuristic visual theme (dark, high-contrast, neon-accented) across the entire UI with consistent typography, spacing, and component styling.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-include-a-simple-navigation-structure-to-access-scenarios-functional-non-functional-test-cases-automation-strategy-ci-cd-plan-risk-analysis-and-folder-structure",
+      "title": "Include a simple navigation structure to access: Scenarios (functional/non-functional), Test Cases, Automation Strategy, CI/CD Plan, Risk Analysis, and Folder Structure.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-new-go-live-section-to-the-qa-documentation-ui-that-explains-how-to-deploy-the-app-to-the-internet-computer-mainnet-using-dfx-including-prerequisites-build-deploy-commands-and-post-deploy-verification-steps",
+      "title": "Add a new \"Go Live\" section to the QA documentation UI that explains how to deploy the app to the Internet Computer (mainnet) using dfx, including prerequisites, build/deploy commands, and post-deploy verification steps.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-top-navigation-desktop-and-mobile-to-include-a-go-live-link-that-smooth-scrolls-to-the-new-deployment-section",
+      "title": "Update the top navigation (desktop and mobile) to include a \"Go Live\" link that smooth-scrolls to the new deployment section.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-the-new-go-live-section-within-the-main-single-page-layout-so-it-appears-in-the-same-scroll-flow-as-the-existing-sections-functional-non-functional-test-cases-automation-ci-cd-risks-structure",
+      "title": "Render the new \"Go Live\" section within the main single-page layout so it appears in the same scroll flow as the existing sections (Functional, Non-Functional, Test Cases, Automation, CI/CD, Risks, Structure).",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Identify functional and non-functional test scenarios for Metaverse Collaboration Platform (VR/AR auth, avatar, chat/files/meetings, cross-device).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Design black-box test cases using equivalence partitioning, boundary value analysis, and user workflow validation.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Automate tests for web (Selenium/Playwright), mobile (Appium), and backend services (API validation).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Create CI/CD integration plan using Jenkins with test reporting via Allure and/or Extent.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Provide risk analysis focused on performance, scalability, security, and accessibility.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Deliver a structured QA automation framework folder layout (tests, data, reports, configs).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Deploy (make the QA documentation UI/framework) live/hosted so it is accessible online.",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Metaverse QA Lab",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

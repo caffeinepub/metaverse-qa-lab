@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.5rem;
+        --background: 222 47% 11%;
+        --foreground: 210 40% 98%;
+        --card: 222 47% 11%;
+        --card-foreground: 210 40% 98%;
+        --popover: 222 47% 15%;
+        --popover-foreground: 210 40% 98%;
+        --primary: 188 100% 50%;
+        --primary-foreground: 222 47% 11%;
+        --secondary: 217 91% 60%;
+        --secondary-foreground: 210 40% 98%;
+        --muted: 217 33% 17%;
+        --muted-foreground: 215 20% 65%;
+        --accent: 280 100% 70%;
+        --accent-foreground: 210 40% 98%;
+        --destructive: 0 84% 60%;
+        --destructive-foreground: 210 40% 98%;
+        --border: 188 100% 50% / 20%;
+        --input: 188 100% 50% / 15%;
+        --ring: 188 100% 50%;
+        --chart-1: 188 100% 50%;
+        --chart-2: 280 100% 70%;
+        --chart-3: 142 76% 36%;
+        --chart-4: 47 96% 53%;
+        --chart-5: 0 84% 60%;
+    }
+
+    .dark {
+        --background: 222 47% 11%;
+        --foreground: 210 40% 98%;
+        --card: 222 47% 15%;
+        --card-foreground: 210 40% 98%;
+        --popover: 222 47% 15%;
+        --popover-foreground: 210 40% 98%;
+        --primary: 188 100% 50%;
+        --primary-foreground: 222 47% 11%;
+        --secondary: 217 91% 60%;
+        --secondary-foreground: 210 40% 98%;
+        --muted: 217 33% 17%;
+        --muted-foreground: 215 20% 65%;
+        --accent: 280 100% 70%;
+        --accent-foreground: 210 40% 98%;
+        --destructive: 0 84% 60%;
+        --destructive-foreground: 210 40% 98%;
+        --border: 188 100% 50% / 20%;
+        --input: 188 100% 50% / 15%;
+        --ring: 188 100% 50%;
+        --chart-1: 188 100% 50%;
+        --chart-2: 280 100% 70%;
+        --chart-3: 142 76% 36%;
+        --chart-4: 47 96% 53%;
+        --chart-5: 0 84% 60%;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+}
+
+@layer utilities {
+    .text-balance {
+        text-wrap: balance;
+    }
+}

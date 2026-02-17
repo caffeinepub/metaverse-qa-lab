@@ -1,0 +1,76 @@
+{
+  "kind": "build_request",
+  "title": "Add Go-Live (Deployment) section and navigation for publishing the app online",
+  "projectName": "Metaverse QA Lab",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-10",
+      "text": "Add a new \"Go Live\" section to the QA documentation UI that explains how to deploy the app to the Internet Computer (mainnet) using dfx, including prerequisites, build/deploy commands, and post-deploy verification steps.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "great muje ise live krna h"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A new page section exists with a stable DOM id (e.g., \"go-live\") that can be linked to via in-page navigation.",
+        "All user-facing text in the new section is in English.",
+        "The section includes: prerequisites (dfx install, ICP identity/wallet notes at a high level), local deploy steps, mainnet deploy steps, and a verification checklist (open canister URL, smoke-check key sections load).",
+        "The section includes at least two copy-to-clipboard code blocks for the most important command sequences (e.g., local deploy and ic deploy)."
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Update the top navigation (desktop and mobile) to include a \"Go Live\" link that smooth-scrolls to the new deployment section.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "great muje ise live krna h"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Top navigation displays a new \"Go Live\" item alongside the existing items.",
+        "Clicking/tapping \"Go Live\" scrolls smoothly to the deployment section and closes the mobile sheet menu if open.",
+        "The navigation update works on both desktop and mobile layouts."
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Render the new \"Go Live\" section within the main single-page layout so it appears in the same scroll flow as the existing sections (Functional, Non-Functional, Test Cases, Automation, CI/CD, Risks, Structure).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "great muje ise live krna h"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The \"Go Live\" section is included in the main page render order and is reachable by scrolling.",
+        "The section styling is consistent with the existing futuristic dark theme (cards, headings, spacing)."
+      ]
+    }
+  ],
+  "constraints": [
+    "Use English for any user-facing text added/changed as part of this request.",
+    "Do not edit files under frontend/src/components/ui or any paths listed as immutable in SYSTEM_CONTEXT.",
+    "Backend must remain single-actor; only add a migration file if state upgrades are required (not expected for this documentation-only change)."
+  ],
+  "nonGoals": [
+    "Actually performing a production deployment on behalf of the user (the app should provide instructions/UI only).",
+    "Adding third-party hosting providers or non-IC deployment targets (e.g., Vercel/Netlify/AWS).",
+    "Adding new authentication providers beyond Internet Identity."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

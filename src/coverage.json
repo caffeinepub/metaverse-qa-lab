@@ -1,0 +1,65 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-17T06:15:45.175Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 3,
+    "implemented": 3,
+    "items": [
+      {
+        "id": "REQ-10",
+        "summary": "Add a new \"Go Live\" section to the QA documentation UI that explains how to deploy the app to the Internet Computer (mainnet) using dfx, including prerequisites, build/deploy commands, and post-deploy verification steps.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/content/goLive.ts",
+          "frontend/src/components/GoLiveSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/content/goLive.ts",
+          "frontend/src/components/GoLiveSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-11",
+        "summary": "Update the top navigation (desktop and mobile) to include a \"Go Live\" link that smooth-scrolls to the new deployment section.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/TopNav.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/TopNav.tsx"
+        ]
+      },
+      {
+        "id": "REQ-12",
+        "summary": "Render the new \"Go Live\" section within the main single-page layout so it appears in the same scroll flow as the existing sections (Functional, Non-Functional, Test Cases, Automation, CI/CD, Risks, Structure).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/PlannerPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/PlannerPage.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/components/GoLiveSection.tsx",
+    "frontend/src/components/TopNav.tsx",
+    "frontend/src/content/goLive.ts",
+    "frontend/src/pages/PlannerPage.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

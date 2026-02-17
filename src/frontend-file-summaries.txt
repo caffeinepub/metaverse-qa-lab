@@ -1,0 +1,8 @@
+{
+  "frontend/src/index.css": "Global CSS file with Tailwind directives and dark futuristic theme using HSL color system with cyan/blue neon accents for the Metaverse QA Lab application.",
+  "frontend/tailwind.config.js": "Tailwind configuration with extended theme including custom colors (cyan/blue neon palette), fonts (Inter, JetBrains Mono), neon shadows, and animation utilities for the dark futuristic design.",
+  "frontend/src/content/goLive.ts": "Content data for the Go Live deployment section including prerequisites, local/mainnet deployment steps, verification checklist, and quick command references.",
+  "frontend/src/components/GoLiveSection.tsx": "React component that renders the Go Live deployment documentation section with copy-to-clipboard code blocks, accordion-based step-by-step instructions, and a post-deployment verification checklist using the app's dark futuristic theme.",
+  "frontend/src/components/TopNav.tsx": "Top navigation component with sticky header, desktop/mobile responsive menu, and smooth-scroll navigation to all sections including the new Go Live section.",
+  "frontend/src/pages/PlannerPage.tsx": "Main page component that renders all sections of the Metaverse QA Lab in a single-page scroll layout with holographic grid background, now including the GoLiveSection."
+}
